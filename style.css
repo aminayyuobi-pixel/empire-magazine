@@ -1,0 +1,145 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  border-top: 5px solid #bd0c0c;
+}
+
+/* Selectors */
+
+h1 {
+  text-transform: uppercase;
+  color: #bd0c0c;
+  letter-spacing: 3px;
+  font-size: 22px;
+}
+
+aside {
+  flex: 0 0 300px;
+  border-top: 5px solid #bd0c0c;
+  border-bottom: 5px solid #bd0c0c;
+  margin-top: 70px;
+}
+
+h3 {
+  margin-top: 16px;
+  padding: 20px 0;
+  text-transform: capitalize;
+  font-weight: bold;
+  text-align: center;
+  background-color: #eee;
+}
+
+p {
+  line-height: 1.4;
+  font-size: 20px;
+  margin-top: 15px;
+}
+
+li {
+  margin-bottom: 40px;
+  list-style: none;
+}
+
+ul {
+  margin-top: 30px;
+}
+
+/* Clases */
+
+.container {
+  width: 930px;
+  margin: 0 auto;
+}
+
+.flex-body {
+  display: flex;
+  align-items: flex-start;
+  gap: 70px;
+}
+
+.main-content {
+  flex: 1;
+}
+
+.main-header {
+  background-color: #f4f4f4;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 0;
+}
+
+.history-img {
+  margin-top: 30px;
+}
+
+.header-links:link {
+  padding-right: 10px;
+  color: #ff9500;
+  text-decoration: none;
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.header-links:hover {
+  text-decoration: underline solid #f00;
+}
+
+.header-links:visited {
+  color: #f00;
+}
+
+.header-links:active {
+  background-color: #000;
+  color: #fff;
+}
+
+.header-links:last-child {
+  padding-right: 0;
+}
+
+.aside-paragraph {
+  font-size: 14px;
+}
+
+.first-content {
+  position: relative;
+}
+
+/* Decendant Elements */
+
+.aside-list p:last-child {
+  margin-bottom: 20px;
+}
+
+footer p {
+  font-size: 18px;
+}
+
+/* Peseudo Clases */
+
+li:last-child {
+  margin-bottom: 0;
+}
+
+/* Peseudo Elements */
+
+img + p::first-letter {
+  font-size: 38px;
+}
+
+/* p::first-line {
+  font-style: italic;
+} */
+
+.label::after {
+  content: "Featured";
+  background-color: #bd0c0c;
+  color: #fff;
+  position: absolute;
+  top: 30px;
+  right: 0;
+}
